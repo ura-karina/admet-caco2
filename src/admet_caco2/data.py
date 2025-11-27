@@ -1,4 +1,3 @@
-from dataclasses import dataclass
 import numpy as np
 import pandas as pd
 import datamol as dm
@@ -8,9 +7,9 @@ SMILES_COL = "smiles"
 TARGET_COL = "caco2"
 
 
-@dataclass
 class Caco2Dataset:
-    df: pd.DataFrame
+    def __init__(self, df):
+        self.df = df
 
     def __len__(self):
         return len(self.df)

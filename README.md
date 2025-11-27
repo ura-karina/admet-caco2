@@ -125,3 +125,12 @@ uv run src/admet_caco2/predict.py -s "CCO"
 ```
 uv run src/admet_caco2/predict.py -s "CCO" --split lohi
 ```
+**7. Future Work**
+
+Итак, планы по дальнейшему улучшению проекта следующие:
+
+* Добавление дескрипторов.
+* Расширение набора fingerprints (AtomPair, FCFP).
+* ОТбор только нужных фичей
+* Использование GNN-моделей.
+* Эксперименты с моделями (например, ансамбли моделей)
