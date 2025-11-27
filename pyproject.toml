@@ -1,0 +1,22 @@
+[project]
+name = "admet-caco2"
+version = "0.1.0"
+description = "ML-пайплайн для предсказания ADMET-свойства Caco-2 по датасету Wang"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datamol>=0.12.5",
+    "joblib>=1.5.2",
+    "lazypredict>=0.2.16",
+    "lohi-splitter>=1.1",
+    "molfeat>=0.11.0",
+    "numpy>=2.3.5",
+    "optuna>=4.6.0",
+    "pandas>=2.3.3",
+    "polaris>=0.1",
+    "pytdc>=0.4.1",
+    "rdkit-pypi>=2022.9.5",
+    "scikit-learn>=1.7.2",
+    "typer>=0.20.0",
+    "xgboost>=3.1.2",
+]
